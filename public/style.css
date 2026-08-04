@@ -1,0 +1,20 @@
+.tour-cta {
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: #7a1f2b;
+    /* deep maroon, common in heritage-school branding */
+    color: #ffffff;
+    font-family: 'Georgia', serif;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.tour-cta:hover {
+    background-color: #591620;
+    transform: translateY(-1px);
+}
